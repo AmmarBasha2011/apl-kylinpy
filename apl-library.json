@@ -1,0 +1,20 @@
+{
+  "name": "kylinpy",
+  "package": "kylinpy",
+  "version": "1.0.0",
+  "title": "مكتبة kylinpy — مكتبة kylinpy للغة APL للغة APL",
+  "description": "مكتبة kylinpy للغة APL. كلمات عربية للغة APL تلف حزمة kylinpy.",
+  "entry": "kylinpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kylinpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kylinpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kylinpy"
+}
